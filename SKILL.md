@@ -6,7 +6,7 @@ category: security
 risk: safe
 source: custom
 date_added: "2026-04-10"
-author: lolze
+author: Mamoruuh
 tags:
   - security
   - audit
