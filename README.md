@@ -1,12 +1,16 @@
 <div align="center">
 
-# 🛡️ Security Sentinel
+# 🛡️ Security Sentinel (AI Agent Skill)
 
 **The Pre-Installation Security Auditor for AI Agent Skills**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Version](https://img.shields.io/badge/version-2.0.0-orange.svg)](#)
+<br>
+[![Claude Code](https://img.shields.io/badge/ Claude_Code-Compatible-6B5B95.svg)](#)
+[![Google Antigravity](https://img.shields.io/badge/Antigravity-Compatible-4285F4.svg)](#)
+[![Cursor](https://img.shields.io/badge/Cursor-Compatible-000000.svg)](#)
 
 *Don't trust blind code. Scan before you install.*
 
