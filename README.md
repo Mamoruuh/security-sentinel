@@ -42,6 +42,16 @@ A malicious skill could silently steal your API keys, exfiltrate sensitive data,
 
 ---
 
+## 📦 Installation
+
+To install Security Sentinel as a skill perfectly integrated into your AI Agent (like Claude Code, Antigravity or Cursor), use the universal `skills` manager:
+
+```bash
+npx skills add https://github.com/Mamoruuh/security-sentinel
+```
+
+---
+
 ## 🚀 Quick Start
 
 No external dependencies are required. Security Sentinel is built perfectly to run using the Python 3.8+ standard library.
